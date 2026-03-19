@@ -1,0 +1,54 @@
+.container{
+    width: 960px ;
+    margin:0 auto 40px;
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 30px;
+}
+
+.box{
+    width: 300px;
+    height: 200px;
+}
+    /*課題1*/
+    .container:first-of-type .box{
+       background: blue;  
+    }
+     /*課題2*/
+    .container:last-of-type .box{
+       background: red;  
+    }
+     /*課題3*/
+     .header{
+        background: #eee;
+     }
+     .header-inner{
+        width:960px;
+        margin:auto;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+     }
+    .nav{
+        display: flex;
+        gap: 30px;
+    }
+    /*課題3*/
+    @media (max-width:768px) {
+    .header-inner{
+        flex-direction: column;
+        align-items: flex-start;
+    }
+    .nav {
+        flex-direction: column;
+        gap:0;
+        width:100%;
+    }
+    .nav li{
+        border-bottom: 1px solid #ccc;
+        padding: 10px 0;
+    }
+    }
+
+
