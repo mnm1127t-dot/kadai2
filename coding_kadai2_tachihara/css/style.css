@@ -1,5 +1,6 @@
-.container{
-    width: 960px ;
+.container01,
+.container02{
+    max-width: 960px ;
     margin:0 auto 40px;
     display: flex;
     justify-content: space-between;
@@ -12,11 +13,11 @@
     height: 200px;
 }
     /*課題1*/
-    .container:first-of-type .box{
+    .container01 .box{
        background: blue;  
     }
      /*課題2*/
-    .container:last-of-type .box{
+    .container02 .box{
        background: red;  
     }
      /*課題3*/
@@ -24,7 +25,7 @@
         background: #eee;
      }
      .header-inner{
-        width:960px;
+        max-width:960px;
         margin:auto;
         display: flex;
         justify-content: space-between;
@@ -32,7 +33,15 @@
      }
     .nav{
         display: flex;
-        gap: 30px;
+        
+    }
+    .nav li{
+        padding: 0 15px;
+    }
+    .nav li:not(:last-child){
+        border-right:1px solid#000;
+        }
+    
     }
     /*課題3*/
     @media (max-width:768px) {
@@ -46,7 +55,7 @@
         width:100%;
     }
     .nav li{
-        border-bottom: 1px solid #ccc;
+        border-bottom: 1px solid #000;
         padding: 10px 0;
     }
     }
